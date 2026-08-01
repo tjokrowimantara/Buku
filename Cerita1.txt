@@ -1,1 +1,5 @@
+<<<<<<< HEADmasin
 Ini adalah cerita tentang seseorang di cerita1 -> ini sekarang rubah di main
+=======
+Ini adalah cerita tentang seseorang di cerita1 mantap lah dirubah
+>>>>>>> ceritaalien
